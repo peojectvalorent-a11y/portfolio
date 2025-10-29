@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ADITYA PRATAP SINGH — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" id="site-nav">
+      <div class="brand">ADITYA PRATAP SINGH</div>
+      <ul class="nav-links">
+        <li><a href="#hero">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="toggle" id="navToggle">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <div class="profile-card">
+          <div class="profile-photo-wrap">
+            <img id="profilePhoto" src="aditya.jpg" alt="Profile photo of ADITYA PRATAP SINGH">
+          </div>
+          <h1>ADITYA PRATAP SINGH</h1>
+          <p class="subtitle">Web Developer</p>
+          <div class="hero-text">
+            <h2>About Me</h2>
+            <p>Hello, I'm <strong>ADITYA PRATAP SINGH</strong>, a web developer and this is my portfolio website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>My Skills</h2>
+        <table class="skills-table">
+          <thead>
+            <tr><th>Skills</th><th>Level</th><th>Tools</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HTML/CSS</td><td>Beginner</td><td>VS Code</td></tr>
+            <tr><td>JavaScript</td><td>Intermediate</td><td>VS Code</td></tr>
+            <tr><td>React</td><td>Advanced</td><td>VS Code</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>My Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Project 1</h3>
+            <p>A project 1</p>
+          </article>
+          <article class="card">
+            <h3>Project 2</h3>
+            <p>Another project</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+          <table class="contact-table">
+            <tr>
+              <td><label for="name">Name</label></td>
+              <td><input type="text" id="name" name="name" required></td>
+            </tr>
+            <tr>
+              <td><label for="email">Email</label></td>
+              <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+              <td><label for="message">Message</label></td>
+              <td><textarea id="message" name="message" rows="4" required></textarea></td>
+            </tr>
+            <tr>
+              <td colspan="2"><button type="submit">Submit</button></td>
+            </tr>
+          </table>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
